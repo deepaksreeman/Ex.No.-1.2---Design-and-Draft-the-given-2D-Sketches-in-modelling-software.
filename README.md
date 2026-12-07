@@ -1,5 +1,5 @@
 # Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
-
+## DATE : 8-10-2026
 ## AIM
 
 To create the given 2D mechanical sketch with the specified dimensions using Autodesk Fusion 360 and prepare the completed sketch for drafting.
